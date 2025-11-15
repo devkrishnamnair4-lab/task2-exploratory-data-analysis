@@ -1,0 +1,7 @@
+Tools & Technologies Used:
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Plotly
+- Jupyter Notebook / VS Code
